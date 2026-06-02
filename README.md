@@ -1,8 +1,8 @@
 # Guía para Instalar Visual Studio Code
 
 ##**Materia:** Base de datos
-##**Autor:** Angelica Valdez
-##**Curso:** 5to. A Informática
+###**Autor:** Angelica Valdez
+####**Curso:** 5to. A Informática
 
 
 ---
